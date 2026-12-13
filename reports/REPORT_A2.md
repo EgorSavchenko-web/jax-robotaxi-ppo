@@ -1,6 +1,6 @@
 # Assignment 2 — Learning to Drive the Robotaxi with PPO
 
-**Egor Savchenko** ([email omitted]), 
+**Egor Savchenko**
 
 **Introduction to Adaptive and Efficient Machine Learning**
 

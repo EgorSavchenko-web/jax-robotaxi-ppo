@@ -1,6 +1,6 @@
 # Assignment 1 — Robotaxi Environment
 
-**Egor Savchenko** ([email omitted]), 
+**Egor Savchenko**
 
 **Introduction to Adaptive and Efficient Machine Learning**
 
