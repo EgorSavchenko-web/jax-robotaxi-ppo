@@ -1,0 +1,38 @@
+{
+  "map_0": {
+    "success_rate": 0.984375,
+    "collision_rate": 0.015625,
+    "collision_with_moving_rate": 0.015625,
+    "timeout_rate": 0.0,
+    "mean_return": 29.319183349609375,
+    "mean_time_to_goal_s": 11.292460441589355,
+    "mean_speed_kmh": 25.095460891723633
+  },
+  "map_1": {
+    "success_rate": 0.984375,
+    "collision_rate": 0.015625,
+    "collision_with_moving_rate": 0.015625,
+    "timeout_rate": 0.0,
+    "mean_return": 29.351369857788086,
+    "mean_time_to_goal_s": 10.960714340209961,
+    "mean_speed_kmh": 25.604402542114258
+  },
+  "map_2": {
+    "success_rate": 0.9296875,
+    "collision_rate": 0.0703125,
+    "collision_with_moving_rate": 0.0703125,
+    "timeout_rate": 0.0,
+    "mean_return": 25.863216400146484,
+    "mean_time_to_goal_s": 14.903361320495605,
+    "mean_speed_kmh": 21.405675888061523
+  },
+  "all_maps": {
+    "success_rate": 0.9661458333333334,
+    "collision_rate": 0.0338541679084301,
+    "collision_with_moving_rate": 0.0338541679084301,
+    "timeout_rate": 0.0,
+    "mean_return": 28.17792320251465,
+    "mean_time_to_goal_s": 12.338006019592285,
+    "mean_speed_kmh": 24.035181045532227
+  }
+}

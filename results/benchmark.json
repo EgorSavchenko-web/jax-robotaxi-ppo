@@ -1,0 +1,25 @@
+{
+  "device": "cpu:0",
+  "cpu_cores": 2,
+  "throughput": {
+    "BaseEnv, 1 env, Python loop": 2975.8246534595482,
+    "BaseEnv, 256 envs, vmap + scan (DP under vmap)": 5333.123905793637,
+    "Robotaxi, 1 env, Python loop": 9024.515321469133,
+    "Robotaxi, 1024 envs, vmap + scan": 71906.91538326537,
+    "Robotaxi, 1024 envs, + obstacle culling": 89887.54181932303,
+    "Robotaxi, 1024 envs, + culling + reset pool": 193376.32502295883
+  },
+  "recompilation": {
+    "base_env_per_map_s": [
+      0.6930709639999577,
+      0.7362331890000178,
+      0.6655495410000185
+    ],
+    "robotaxi_per_map_s": [
+      0.6704086359999337,
+      0.0011144190000322851,
+      0.0009540119999655872
+    ],
+    "robotaxi_compilations": 1
+  }
+}

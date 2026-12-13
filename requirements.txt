@@ -1,0 +1,12 @@
+jax==0.11.2
+chex==0.1.92
+optax==0.2.8
+equinox==0.13.8
+numpy==2.5.3
+
+pygame==2.6.1
+imageio==2.37.4
+imageio-ffmpeg==0.6.0
+matplotlib==3.11.2
+
+pytest==9.1.1

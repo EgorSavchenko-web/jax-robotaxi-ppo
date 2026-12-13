@@ -1,0 +1,10 @@
+{
+  "seed": 0,
+  "hidden": [
+    128,
+    128
+  ],
+  "obs_size": 77,
+  "training_minutes": 20.7,
+  "final_success_rate": 0.9502186218897501
+}
